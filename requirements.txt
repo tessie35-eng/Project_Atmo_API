@@ -1,0 +1,9 @@
+torch
+numpy
+faiss-cpu
+transformers
+sentence_transformers
+fastapi
+requests
+streamlit
+pydantic
